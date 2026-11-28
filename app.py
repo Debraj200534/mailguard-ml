@@ -92,6 +92,7 @@ def load_or_train_model():
     return pipeline
 
 model = load_or_train_model()
+init_db()
 
 # ==========================================
 # 3. ROUTES & API ENDPOINTS
